@@ -1,8 +1,10 @@
 # [NMRiH2: Unchained] Match Stats
 
-A No More Room in Hell 2 mod that shows what everybody did in a match and replays where they went on the map.
+A No More Room in Hell 2 mod that adds end screen stats for nerds, with a timeline to replay the match.
 
-![Match Stats](docs/match-stats.png)
+[![Match Stats](docs/match-stats.gif)](docs/match-stats.mp4)
+
+Click it for the full video.
 
 
 ## Installing
